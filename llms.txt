@@ -1,10 +1,10 @@
 # Ank Kumar
 
-> Enterprise AI & Platform Architecture Leader in Bengaluru, India, with 18+ years designing large-scale banking platforms, AIOps automation, and open-systems research.
+> Enterprise AI & Platform Architecture Leader, with 18+ years designing large-scale BFSI platforms, AI Solutions, automation, and open-systems research.
 
 ## Core Pages
-- [Portfolio & Experience](https://ank-kumar.github.io/): Career overview, enterprise AI architecture, certifications, and open-source projects.
-- [Blog & Working Papers](https://ank-kumar.github.io/blog/): Research notes, briefs, and papers on AI systems, physics, and monetary theory.
+- [Portfolio & Experience](https://ank-kumar.github.io/): Career overview, Enterprise AI architecture, certifications, and open-source projects.
+- [Blog & Working Papers](https://ank-kumar.github.io/blog/): First principles based Research notes, briefs, white papers and blog posts on AI systems, physics, and monetary theory.
 - [Wikimedia Photo Showcase](https://ank-kumar.github.io/ank-kumar-photo-contributions/): Reach map of 12,684 CC BY-SA 4.0 photographs with 101.6M+ Wikipedia views.
 
 ## Research Papers
