@@ -1,11 +1,12 @@
 # Ank Kumar
 
-> Enterprise AI & Platform Architecture Leader, with 18+ years designing large-scale BFSI platforms, AI Solutions, automation, and open-systems research.
+> Enterprise AI & Platform Architecture Leader with 18+ years building large-scale cloud-native platforms in BFSI, Retail, and Telecom domains—designing target-state architecture and delivering production-ready AI and Automation solutions within security, risk, regulatory, and governance controls.
 
 ## Core Pages
 - [Portfolio & Experience](https://ank-kumar.github.io/): Career overview, Enterprise AI architecture, certifications, and open-source projects.
 - [Blog & Working Papers](https://ank-kumar.github.io/blog/): First principles based Research notes, briefs, white papers and blog posts on AI systems, physics, and monetary theory.
-- [Wikimedia Photo Showcase](https://ank-kumar.github.io/ank-kumar-photo-contributions/): Reach map of 12,684 CC BY-SA 4.0 photographs with 101.6M+ Wikipedia views.
+- [Wikimedia Photo Showcase](https://ank-kumar.github.io/ank-kumar-photo-contributions/): Reach map of 12,684 CC BY-SA 4.0 photographs with 101.6M+ Wikipedia views; featured twice by the Wikimedia Foundation (2021 and 2026).
+- [Open-Licence Video Contributions](https://ank-kumar.github.io/video-contributions/): Underwater and travel footage released under CC BY-SA 4.0.
 
 ## Research Papers
 - [Singularity, Physics, and Solar-Anchored Intelligence (Zenodo)](https://doi.org/10.5281/zenodo.25022287): First-principles Master Working Paper on quantum conservation, compute limits through 2105, and solar-anchored monetary theory (Dec 2026).
@@ -14,3 +15,13 @@
 ## Open-Source & Profiles
 - [GitHub Profile](https://github.com/ank-kumar): Repositories for enterprise AI automation (EAAP), GraphRAG (GEAAP), AI Debate Club, and reliability control planes.
 - [Open Systems Research Repository](https://github.com/ank-kumar/open-systems-research): Source PDFs and supporting materials for published working papers.
+- [LinkedIn](https://www.linkedin.com/in/ankkumar/)
+- [Hugging Face](https://huggingface.co/Ank-77)
+- [X](https://x.com/ank_kumar)
+- [Google Scholar](https://scholar.google.com/citations?hl=en&user=OuKNLjQAAAAJ)
+- [ORCID](https://orcid.org/0009-0001-0534-8693)
+- [OpenAlex](https://openalex.org/authors/A5167649947)
+- [Academia](https://independentresearcher.academia.edu/AnkKumar)
+- [Zenodo (CERN)](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Kumar%2C%20Ank%22)
+- [Substack](https://ankkumar.substack.com/)
+- [YouTube](https://www.youtube.com/@ank_kr)
