@@ -1,11 +1,11 @@
 # Ank Kumar
 
-> Enterprise AI & Platform Architecture Leader with 18+ years building large-scale cloud-native platforms in BFSI, Retail, and Telecom domains—designing target-state architecture and delivering production-ready AI and Automation solutions within security, risk, regulatory, and governance controls.
+> Enterprise AI & Platform Architecture Leader with 13+ years building large-scale cloud-native platforms in BFSI, Retail, and Telecom domains (plus 5 years in entrepreneurial IT)—designing target-state architecture and delivering production-ready AI and Automation solutions in compliance with security, risk, regulatory, and governance controls.
 
 ## Core Pages
 - [Portfolio & Experience](https://ank-kumar.github.io/): Career overview, Enterprise AI architecture, certifications, and open-source projects.
 - [Blog & Working Papers](https://ank-kumar.github.io/blog/): First principles based Research notes, briefs, white papers and blog posts on AI systems, physics, and monetary theory.
-- [Wikimedia Photo Showcase](https://ank-kumar.github.io/ank-kumar-photo-contributions/): Reach map of 12,684 CC BY-SA 4.0 photographs with 101.6M+ Wikipedia views; featured twice by the Wikimedia Foundation (2021 and 2026).
+- [Wikimedia Photo Showcase](https://ank-kumar.github.io/ank-kumar-photo-contributions/): Reach map of 12,684 CC BY-SA 4.0 photographs with 101.6M+ views of open-licence photograph contributions on Wikimedia; featured twice by the Wikimedia Foundation (2021 and 2026).
 - [Open-Licence Video Contributions](https://ank-kumar.github.io/video-contributions/): Underwater and travel footage released under CC BY-SA 4.0.
 
 ## Research Papers
@@ -23,5 +23,7 @@
 - [OpenAlex](https://openalex.org/authors/A5167649947)
 - [Academia](https://independentresearcher.academia.edu/AnkKumar)
 - [Zenodo (CERN)](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Kumar%2C%20Ank%22)
+- [SSRN](https://ssrn.com)
 - [Substack](https://ankkumar.substack.com/)
 - [YouTube](https://www.youtube.com/@ank_kr)
+- [Flickr](https://flickr.com)
